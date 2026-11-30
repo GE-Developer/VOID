@@ -2644,289 +2644,289 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يحتوي كل تطبيق [VOID] على معامل مخفي — **VOID Secret (كلمة المرور الداخلية)**.  الميزات: • مُختار من مجموعة كبيرة من الخيارات; • يُنشأ بشكل متطابق على جميع الأجهزة; • غير مخزّن في البيانات ولا يُنقل عبر الشبكة; • يجعل فك التشفير ممكناً داخل التطبيق فقط.  **حتى لو كانت كلمة المرور معروفة، تبقى البيانات مشفرة بدون VOID Secret الصحيح**."
+            "value" : "**رقم VOID** هو قيمة إضافية تُمزج مع كلمة المرور قبل اشتقاق المفتاح.  الميزات: • واحد من 1000 رقم، والرقم 0 لا يضيف شيئاً; • يعمل بالطريقة نفسها على جميع الأجهزة; • لا يُخزَّن في البيانات المشفرة ولا يُرسل إلى أي مكان; • يتطلب فك التشفير كلمة المرور نفسها والرقم نفسه.  **رقم VOID ليس سراً: الطريقة مفتوحة ولا توجد سوى 1000 رقم، لذا فإن كلمة المرور القوية هي ما يحمي بياناتك**."
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hər bir [VOID] tətbiqi gizli parametrə malikdir — **VOID Secret (daxili şifrə)**.  Xüsusiyyətlər: • Geniş seçimlər arasından seçilir; • Bütün cihazlarda eyni şəkildə generasiya olunur; • Məlumatda saxlanılmır və şəbəkə üzərindən ötürülmür; • Deşifrəni yalnız tətbiq daxilində mümkün edir.  **Şifrə bilinsə belə, düzgün VOID Secret olmadan məlumat şifrəli qalır.**"
+            "value" : "**VOID nömrəsi** açar yaradılmazdan əvvəl şifrənizə qarışdırılan əlavə dəyərdir.  Xüsusiyyətlər: • 1000 nömrədən biri, 0 heç nə əlavə etmir; • Bütün cihazlarda eyni işləyir; • Şifrələnmiş məlumatda saxlanılmır və heç yerə göndərilmir; • Deşifrə üçün eyni şifrə və eyni nömrə lazımdır.  **VOID nömrəsi sirr deyil: üsul açıqdır və cəmi 1000 nömrə var, ona görə məlumatınızı güclü şifrə qoruyur.**"
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Кожнае прыкладанне [VOID] змяшчае схаваны параметр — **VOID Secret (унутраны пароль)**.  Асаблівасці: • Абіраецца з вялікага набору варыянтаў; • Генеруецца аднолькава на ўсіх прыладах; • Не захоўваецца ў даных і не перадаецца па сетцы; • Дазваляе расшыфроўку толькі ўнутры прыкладання.  **Нават калі пароль вядомы, без правільнага VOID Secret даныя застаюцца зашыфраванымі**."
+            "value" : "**Нумар VOID** — дадатковае значэнне, якое дадаецца да пароля перад стварэннем ключа.  Асаблівасці: • Адзін з 1000 нумароў, 0 нічога не дадае; • Аднолькава працуе на ўсіх прыладах; • Не захоўваецца ў зашыфраваных даных і нікуды не адпраўляецца; • Для расшыфроўкі патрэбныя той жа пароль і той жа нумар.  **Нумар VOID не з'яўляецца сакрэтам: метад адкрыты, а нумароў усяго 1000, таму даныя абараняе надзейны пароль**."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "প্রতিটি [VOID] অ্যাপ্লিকেশনে একটি লুকানো প্যারামিটার রয়েছে — **VOID Secret (অভ্যন্তরীণ পাসওয়ার্ড)**।  বৈশিষ্ট্য: • বিভিন্ন বিকল্পের একটি বড় সেট থেকে নির্বাচিত; • সমস্ত ডিভাইসে একইভাবে তৈরি; • ডেটায় সংরক্ষিত বা নেটওয়ার্কে প্রেরিত হয় না; • শুধুমাত্র অ্যাপ্লিকেশনের মধ্যে ডিক্রিপশন সম্ভব করে।  **পাসওয়ার্ড জানা থাকলেও, সঠিক VOID Secret ছাড়া ডেটা এনক্রিপ্টেড থাকে**।"
+            "value" : "**VOID নম্বর** হলো একটি অতিরিক্ত মান, যা কী তৈরির আগে আপনার পাসওয়ার্ডের সঙ্গে মেশানো হয়।  বৈশিষ্ট্য: • 1000টি নম্বরের একটি, 0 কিছুই যোগ করে না; • সব ডিভাইসে একইভাবে কাজ করে; • এনক্রিপ্ট করা ডেটায় সংরক্ষিত হয় না এবং কোথাও পাঠানো হয় না; • ডিক্রিপশনের জন্য একই পাসওয়ার্ড ও একই নম্বর প্রয়োজন।  **VOID নম্বর কোনো গোপন বিষয় নয়: পদ্ধতিটি উন্মুক্ত এবং নম্বর মাত্র 1000টি, তাই আপনার ডেটা রক্ষা করে একটি শক্তিশালী পাসওয়ার্ড**।"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada aplicació [VOID] conté un paràmetre ocult — **VOID Secret (contrasenya interna)**.  Característiques: • Escollit a partir d'un ampli conjunt de variants; • Generat de manera idèntica a tots els dispositius; • No s'emmagatzema en dades ni es transmet per la xarxa; • Fa que el desxifrat només sigui possible dins de l'aplicació.  **Fins i tot si es coneix la contrasenya, sense el VOID Secret correcte les dades continuen xifrades**."
+            "value" : "El **número VOID** és un valor addicional que es barreja amb la contrasenya abans de derivar la clau.  Característiques: • Un de 1.000 números, el 0 no hi afegeix res; • Funciona igual a tots els dispositius; • No s'emmagatzema a les dades xifrades ni s'envia enlloc; • Per desxifrar calen la mateixa contrasenya i el mateix número.  **El número VOID no és un secret: el mètode és obert i només hi ha 1.000 números, així que el que protegeix les dades és una contrasenya forta**."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Každá aplikace [VOID] obsahuje skrytý parametr — **VOID Secret (interní heslo)**.  Vlastnosti: • Vybrán z velké sady variant; • Generuje se shodně na všech zařízeních; • Neukládá se do dat ani se nepřenáší po síti; • Umožňuje dešifrování pouze v rámci aplikace.  **I když je heslo známé, bez správného VOID Secretu data zůstávají zašifrovaná**."
+            "value" : "**Číslo VOID** je doplňková hodnota, která se před odvozením klíče přimíchá k vašemu heslu.  Vlastnosti: • Jedno z 1000 čísel, 0 nepřidává nic; • Funguje stejně na všech zařízeních; • Neukládá se do zašifrovaných dat a nikam se neodesílá; • K dešifrování je potřeba stejné heslo a stejné číslo.  **Číslo VOID není tajemství: metoda je otevřená a čísel je jen 1000, takže data chrání silné heslo**."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hver [VOID]-app indeholder en skjult parameter — **VOID Secret (intern adgangskode)**.  Egenskaber: • Udvalgt fra et stort sæt varianter; • Genereres identisk på alle enheder; • Gemmes ikke i data og sendes ikke over netværket; • Gør dekryptering mulig kun i selve appen.  **Selv hvis adgangskoden er kendt, forbliver dataene krypteret uden den korrekte VOID Secret**."
+            "value" : "**VOID-nummeret** er en ekstra værdi, der blandes ind i din adgangskode, før nøglen udledes.  Egenskaber: • Et af 1.000 numre, 0 tilføjer intet; • Virker ens på alle enheder; • Gemmes ikke i de krypterede data og sendes ingen steder hen; • Dekryptering kræver samme adgangskode og samme nummer.  **VOID-nummeret er ikke en hemmelighed: metoden er åben, og der er kun 1.000 numre, så det er en stærk adgangskode, der beskytter dine data**."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jede [VOID]-App enthält einen versteckten Parameter — **VOID Secret (internes Passwort)**.  Merkmale: • Wird aus einer großen Menge an Varianten ausgewählt; • Wird auf allen Geräten identisch generiert; • Wird nicht gespeichert oder über das Netzwerk übertragen; • Ermöglicht eine Entschlüsselung nur innerhalb der App.  **Selbst wenn das Passwort bekannt ist, bleiben die Daten ohne das korrekte VOID Secret verschlüsselt.**"
+            "value" : "Die **VOID-Nummer** ist ein zusätzlicher Wert, der vor der Schlüsselableitung in Ihr Passwort eingemischt wird.  Merkmale: • Eine von 1.000 Nummern, 0 fügt nichts hinzu; • Funktioniert auf allen Geräten gleich; • Wird nicht in den verschlüsselten Daten gespeichert und nirgendwohin gesendet; • Zum Entschlüsseln braucht man dasselbe Passwort und dieselbe Nummer.  **Die VOID-Nummer ist kein Geheimnis: Das Verfahren ist offen und es gibt nur 1.000 Nummern. Ihre Daten schützt ein starkes Passwort.**"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κάθε εφαρμογή [VOID] περιλαμβάνει μια κρυφή παράμετρο — **VOID Secret (εσωτερικός κωδικός)**.  Χαρακτηριστικά: • Επιλέγεται από ένα μεγάλο σύνολο εκδοχών; • Δημιουργείται με τον ίδιο τρόπο σε όλες τις συσκευές; • Δεν αποθηκεύεται στα δεδομένα ούτε μεταδίδεται μέσω του δικτύου; • Καθιστά δυνατή την αποκρυπτογράφηση μόνο μέσα στην εφαρμογή.  **Ακόμη κι αν ο κωδικός πρόσβασης είναι γνωστός, χωρίς το σωστό VOID Secret τα δεδομένα παραμένουν κρυπτογραφημένα**."
+            "value" : "Ο **αριθμός VOID** είναι μια πρόσθετη τιμή που αναμειγνύεται με τον κωδικό πρόσβασης πριν από την παραγωγή του κλειδιού.  Χαρακτηριστικά: • Ένας από 1.000 αριθμούς, το 0 δεν προσθέτει τίποτα; • Λειτουργεί με τον ίδιο τρόπο σε όλες τις συσκευές; • Δεν αποθηκεύεται στα κρυπτογραφημένα δεδομένα και δεν στέλνεται πουθενά; • Η αποκρυπτογράφηση απαιτεί τον ίδιο κωδικό και τον ίδιο αριθμό.  **Ο αριθμός VOID δεν είναι μυστικό: η μέθοδος είναι ανοιχτή και υπάρχουν μόνο 1.000 αριθμοί, οπότε τα δεδομένα σας τα προστατεύει ένας ισχυρός κωδικός πρόσβασης**."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Each [VOID] application contains a hidden parameter — **VOID Secret (internal password)**.  Features: • Selected from a large set of variants; • Generated identically across all devices; • Not stored in data or transmitted over the network; • Makes decryption possible only within the application.  **Even if the password is known, without the correct VOID Secret, the data remains encrypted**."
+            "value" : "The **VOID number** is an extra value mixed into your password before the key is derived.  Features: • One of 1,000 numbers, 0 adds nothing; • Works the same on every device; • Not stored in the encrypted data and never sent anywhere; • Decryption needs the same password and the same number.  **The VOID number is not a secret: the method is open and there are only 1,000 numbers, so a strong password is what protects your data**."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada aplicación [VOID] contiene un parámetro oculto: **VOID Secret (contraseña interna)**.  Características: • se selecciona de un amplio conjunto de variantes; • se genera de forma idéntica en todos los dispositivos; • no se almacena en los datos ni se transmite por la red; • hace que el descifrado solo sea posible dentro de la aplicación.  **Incluso si se conoce la contraseña, sin el VOID Secret correcto los datos permanecen cifrados**."
+            "value" : "El **número VOID** es un valor adicional que se mezcla con la contraseña antes de derivar la clave.  Características: • uno de 1000 números, el 0 no añade nada; • funciona igual en todos los dispositivos; • no se guarda en los datos cifrados ni se envía a ninguna parte; • para descifrar se necesitan la misma contraseña y el mismo número.  **El número VOID no es un secreto: el método es abierto y solo hay 1000 números, así que lo que protege los datos es una contraseña segura**."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "هر برنامه [VOID] حاوی یک پارامتر پنهان است — **VOID Secret (رمز عبور داخلی)**.  ویژگی‌ها: • از مجموعه بزرگی از گزینه‌ها انتخاب می‌شود; • روی همه دستگاه‌ها به‌طور یکسان تولید می‌شود; • در داده‌ها ذخیره نمی‌شود و از طریق شبکه ارسال نمی‌شود; • رمزگشایی را فقط در داخل برنامه ممکن می‌سازد.  **حتی اگر رمز عبور شناخته شده باشد، بدون VOID Secret صحیح، داده‌ها رمزشده باقی می‌مانند**."
+            "value" : "**شماره VOID** مقداری اضافی است که پیش از ساخت کلید با رمز عبور شما ترکیب می‌شود.  ویژگی‌ها: • یکی از 1000 شماره، و 0 چیزی اضافه نمی‌کند; • روی همه دستگاه‌ها یکسان کار می‌کند; • در داده‌های رمزشده ذخیره نمی‌شود و به جایی ارسال نمی‌شود; • برای رمزگشایی همان رمز عبور و همان شماره لازم است.  **شماره VOID راز نیست: روش آن باز است و فقط 1000 شماره وجود دارد، پس آنچه از داده‌های شما محافظت می‌کند یک رمز عبور قوی است**."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jokainen [VOID]-sovellus sisältää piilotetun parametrin — **VOID Secretin (sisäisen salasanan)**.  Ominaisuudet: • Valitaan laajasta vaihtoehtojoukosta; • Luodaan identtisesti kaikilla laitteilla; • Ei tallenneta tietoihin eikä lähetetä verkon kautta; • Mahdollistaa salauksen purkamisen vain sovelluksen sisällä.  **Vaikka salasana olisi tiedossa, ilman oikeaa VOID Secret -arvoa data pysyy salattuna**."
+            "value" : "**VOID-numero** on lisäarvo, joka sekoitetaan salasanaasi ennen avaimen johtamista.  Ominaisuudet: • Yksi 1 000 numerosta, 0 ei lisää mitään; • Toimii samoin kaikilla laitteilla; • Ei tallennu salattuihin tietoihin eikä lähde minnekään; • Purkamiseen tarvitaan sama salasana ja sama numero.  **VOID-numero ei ole salaisuus: menetelmä on avoin ja numeroita on vain 1 000, joten tietojasi suojaa vahva salasana**."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chaque application [VOID] contient un paramètre caché — **VOID Secret (mot de passe interne)**.  Caractéristiques : • Sélectionné dans un large ensemble de variantes ; • Généré de manière identique sur tous les appareils ; • Non stocké dans les données ni transmis sur le réseau ; • Rend le déchiffrement possible uniquement dans l'application.  **Même si le mot de passe est connu, sans le VOID Secret approprié, les données restent chiffrées**."
+            "value" : "Le **numéro VOID** est une valeur supplémentaire mélangée à votre mot de passe avant la dérivation de la clé.  Caractéristiques : • Un numéro parmi 1 000, le 0 n'ajoute rien ; • Fonctionne de la même façon sur tous les appareils ; • N'est pas stocké dans les données chiffrées et n'est envoyé nulle part ; • Le déchiffrement exige le même mot de passe et le même numéro.  **Le numéro VOID n'est pas un secret : la méthode est ouverte et il n'existe que 1 000 numéros, c'est donc un mot de passe robuste qui protège vos données**."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "כל אפליקציית [VOID] מכילה פרמטר נסתר — **VOID Secret (סיסמה פנימית)**.  תכונות: • נבחר מתוך מערך גדול של אפשרויות; • נוצר באופן זהה בכל המכשירים; • אינו מאוחסן בנתונים או מועבר ברשת; • מאפשר פענוח רק בתוך האפליקציה.  **גם אם הסיסמה ידועה, ללא ה-VOID Secret הנכון הנתונים נשארים מוצפנים**."
+            "value" : "**מספר VOID** הוא ערך נוסף שמשולב בסיסמה שלך לפני יצירת המפתח.  תכונות: • אחד מתוך 1000 מספרים, 0 לא מוסיף דבר; • פועל באותו אופן בכל המכשירים; • אינו נשמר בנתונים המוצפנים ואינו נשלח לשום מקום; • לפענוח נדרשים אותה סיסמה ואותו מספר.  **מספר VOID אינו סוד: השיטה פתוחה ויש רק 1000 מספרים, ולכן מה שמגן על הנתונים שלך הוא סיסמה חזקה**."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "हर [VOID] एप्लिकेशन में एक छिपा हुआ पैरामीटर होता है — **VOID Secret (आंतरिक पासवर्ड)**।  विशेषताएँ: • बड़े विकल्पों के सेट से चुना जाता है; • सभी डिवाइसों पर समान रूप से उत्पन्न होता है; • डेटा में संग्रहीत नहीं होता और न ही नेटवर्क पर भेजा जाता है; • केवल एप्लिकेशन के भीतर डिक्रिप्शन को संभव बनाता है।  **पासवर्ड पता होने पर भी, सही VOID Secret के बिना डेटा एन्क्रिप्टेड ही रहता है।**"
+            "value" : "**VOID नंबर** एक अतिरिक्त मान है, जिसे कुंजी बनाने से पहले आपके पासवर्ड में मिलाया जाता है।  विशेषताएँ: • 1000 नंबरों में से एक, 0 कुछ नहीं जोड़ता; • सभी डिवाइसों पर एक जैसा काम करता है; • एन्क्रिप्टेड डेटा में संग्रहीत नहीं होता और कहीं नहीं भेजा जाता; • डिक्रिप्शन के लिए वही पासवर्ड और वही नंबर चाहिए।  **VOID नंबर कोई रहस्य नहीं है: तरीका खुला है और केवल 1000 नंबर हैं, इसलिए आपके डेटा की सुरक्षा एक मज़बूत पासवर्ड करता है।**"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Svaka [VOID] aplikacija sadrži skriveni parametar — **VOID Secret (interna lozinka)**.  Značajke: • Odabran iz velikog skupa varijanti; • Generira se identično na svim uređajima; • Ne pohranjuje se u podacima niti se prenosi mrežom; • Omogućuje dešifriranje samo unutar aplikacije.  **Čak i ako je lozinka poznata, bez ispravnog VOID Secreta podaci ostaju šifrirani**."
+            "value" : "**VOID broj** dodatna je vrijednost koja se prije izvođenja ključa umiješa u vašu lozinku.  Značajke: • Jedan od 1000 brojeva, 0 ne dodaje ništa; • Radi jednako na svim uređajima; • Ne pohranjuje se u šifriranim podacima i ne šalje se nikamo; • Za dešifriranje su potrebni ista lozinka i isti broj.  **VOID broj nije tajna: metoda je otvorena, a brojeva je samo 1000, pa vaše podatke štiti jaka lozinka**."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Minden [VOID] alkalmazás tartalmaz egy rejtett paramétert — a **VOID Secretet (belső jelszó)**.  Jellemzők: • Nagy számú változat közül kerül kiválasztásra; • Minden eszközön azonos módon generálódik; • Nem tárolódik az adatokban, és nem kerül továbbításra a hálózaton; • Csak az alkalmazáson belül teszi lehetővé a visszafejtést.  **Még ha a jelszó ismert is, a megfelelő VOID Secret nélkül az adatok titkosítva maradnak.**"
+            "value" : "A **VOID-szám** egy kiegészítő érték, amelyet a kulcs előállítása előtt az alkalmazás a jelszavához kever.  Jellemzők: • 1000 szám egyike, a 0 semmit sem ad hozzá; • Minden eszközön ugyanúgy működik; • Nem tárolódik a titkosított adatokban, és sehová sem kerül elküldésre; • A visszafejtéshez ugyanaz a jelszó és ugyanaz a szám kell.  **A VOID-szám nem titok: a módszer nyílt, és csak 1000 szám létezik, ezért az adatait egy erős jelszó védi.**"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Յուրաքանչյուր [VOID] հավելված ունի գաղտնի պարամետր — **VOID Secret (ներքին գաղտնաբառ)**.  Հատկություններ:  • Ընտրվում է մեծ տարբերակների հավաքածուից; • Ստեղծվում է բոլոր սարքերում նույն կերպ; • Տվյալներում չի պահվում և չի փոխանցվում ցանցով; • Ապակոդավորումը հնարավոր է միայն հավելվածի ներսում.  **Նույնիսկ եթե գաղտնաբառը հայտնի է, առանց ճիշտ VOID Secret-ի տվյալները շարունակում են մնալ կոդավորված.**"
+            "value" : "**VOID համարը** լրացուցիչ արժեք է, որը բանալին ստեղծելուց առաջ խառնվում է ձեր գաղտնաբառին.  Հատկություններ:  • 1000 համարներից մեկը, 0-ն ոչինչ չի ավելացնում; • Բոլոր սարքերում աշխատում է նույն կերպ; • Չի պահվում կոդավորված տվյալներում և ոչ մի տեղ չի ուղարկվում; • Ապակոդավորման համար անհրաժեշտ են նույն գաղտնաբառը և նույն համարը.  **VOID համարը գաղտնիք չէ. մեթոդը բաց է, և կա ընդամենը 1000 համար, ուստի ձեր տվյալները պաշտպանում է ուժեղ գաղտնաբառը.**"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Setiap aplikasi [VOID] berisi parameter tersembunyi — **VOID Secret (kata sandi internal)**.  Fitur: • Dipilih dari sekumpulan varian yang besar; • Dihasilkan secara identik di semua perangkat; • Tidak disimpan dalam data maupun dikirim melalui jaringan; • Membuat dekripsi hanya mungkin di dalam aplikasi.  **Meski kata sandinya diketahui, tanpa VOID Secret yang benar data tetap terenkripsi.**"
+            "value" : "**Nomor VOID** adalah nilai tambahan yang dicampurkan ke kata sandi Anda sebelum kunci diturunkan.  Fitur: • Salah satu dari 1.000 nomor, 0 tidak menambahkan apa pun; • Bekerja sama di semua perangkat; • Tidak disimpan dalam data terenkripsi dan tidak dikirim ke mana pun; • Dekripsi memerlukan kata sandi yang sama dan nomor yang sama.  **Nomor VOID bukan rahasia: metodenya terbuka dan hanya ada 1.000 nomor, jadi yang melindungi data Anda adalah kata sandi yang kuat.**"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hver [VOID]-forrit inniheldur falinn þátt — **VOID Secret (innra lykilorð)**.  Eiginleikar: • Valinn úr stórum safni möguleika; • Myndaður á sama hátt á öllum tækjum; • Er hvorki geymdur í gögnum né sendur yfir netið; • Gerir afkóðun aðeins mögulega innan forritsins.  **Jafnvel þótt lykilorðið sé þekkt halda gögnin áfram að vera dulrituð nema rétti VOID Secret sé til staðar.**"
+            "value" : "**VOID-númerið** er aukagildi sem er blandað inn í lykilorðið þitt áður en lykillinn er leiddur út.  Eiginleikar: • Eitt af 1.000 númerum, 0 bætir engu við; • Virkar eins á öllum tækjum; • Er ekki geymt í dulrituðu gögnunum og er hvergi sent; • Til að afkóða þarf sama lykilorð og sama númer.  **VOID-númerið er ekki leyndarmál: aðferðin er opin og númerin eru aðeins 1.000, svo það er sterkt lykilorð sem verndar gögnin þín.**"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ogni applicazione [VOID] contiene un parametro nascosto — **VOID Secret (password interna)**.  Caratteristiche: • Selezionato da un ampio insieme di varianti; • Generato in modo identico su tutti i dispositivi; • Non viene memorizzato nei dati né trasmesso sulla rete; • Rende la decifratura possibile solo all'interno dell'applicazione.  **Anche conoscendo la password, senza il VOID Secret corretto i dati rimangono cifrati**."
+            "value" : "Il **numero VOID** è un valore aggiuntivo che viene mescolato alla password prima di derivare la chiave.  Caratteristiche: • Uno tra 1.000 numeri, lo 0 non aggiunge nulla; • Funziona allo stesso modo su tutti i dispositivi; • Non viene memorizzato nei dati cifrati né inviato da nessuna parte; • Per decifrare servono la stessa password e lo stesso numero.  **Il numero VOID non è un segreto: il metodo è aperto e i numeri sono solo 1.000, quindi a proteggere i dati è una password robusta**."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "各 [VOID] アプリには隠されたパラメータ **VOID Secret（内部パスワード）** が含まれています。  特徴: • 多数の候補から選ばれる。 • すべてのデバイスで同じように生成される。 • データとして保存されたりネットワークで送信されたりしない。 • アプリ内でのみ復号を可能にする。  **パスワードが分かっていても、正しい VOID Secret がなければデータは暗号化されたままです。**"
+            "value" : "**VOID 番号**は、鍵を導出する前にパスワードへ混ぜ込まれる追加の値です。  特徴: • 1000 個の番号から 1 つを選ぶ。0 は何も加えない。 • すべてのデバイスで同じように機能する。 • 暗号化されたデータには保存されず、どこにも送信されない。 • 復号には同じパスワードと同じ番号が必要。  **VOID 番号は秘密ではありません。方式は公開されており番号は 1000 個しかないため、データを守るのは強力なパスワードです。**"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ყოველი [VOID] აპლიკაცია შეიცავს დამალულ პარამეტრს — **VOID Secret (შიდა პაროლი)**.  თავისებურებები: • აირჩევა დიდი ვარიანტების ნაკრებიდან; • ერთნაირად გენერირდება ყველა მოწყობილობაზე; • მონაცემებში არ ინახება და ქსელით არ გადაეცემა; • დეშიფრაციას შესაძლებელს ხდის მხოლოდ აპლიკაციის ფარგლებში.  **თუნდაც პაროლი იყოს ცნობილი, სწორი VOID Secret-ის გარეშე მონაცემები დაშიფრულად დარჩება**."
+            "value" : "**VOID ნომერი** დამატებითი მნიშვნელობაა, რომელიც გასაღების მიღებამდე თქვენს პაროლს ერევა.  თავისებურებები: • 1000 ნომრიდან ერთ-ერთი, 0 არაფერს ამატებს; • ყველა მოწყობილობაზე ერთნაირად მუშაობს; • დაშიფრულ მონაცემებში არ ინახება და არსად იგზავნება; • დეშიფრაციისთვის საჭიროა იგივე პაროლი და იგივე ნომერი.  **VOID ნომერი საიდუმლო არ არის: მეთოდი ღიაა და სულ 1000 ნომერია, ამიტომ თქვენს მონაცემებს ძლიერი პაროლი იცავს**."
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Әрбір [VOID] қолданбасы жасырын параметр — **VOID Secret (ішкі құпия сөз)** — бар.  Ерекшеліктері: • Үлкен нұсқалар жиынынан таңдалады; • Барлық құрылғыларда бірдей жасалады; • Деректерде сақталмайды немесе желі арқылы жіберілмейді; • Шифрды шешуді тек қолданба ішінде ғана мүмкін етеді.  **Тіпті құпия сөз белгілі болса да, дұрыс VOID Secret болмаса, деректер шифрланған күйінде қалады**."
+            "value" : "**VOID нөмірі** — кілт жасалмас бұрын құпия сөзіңізге қосылатын қосымша мән.  Ерекшеліктері: • 1000 нөмірдің бірі, 0 ештеңе қоспайды; • Барлық құрылғыларда бірдей жұмыс істейді; • Шифрланған деректерде сақталмайды және ешқайда жіберілмейді; • Шифрды шешу үшін сол құпия сөз бен сол нөмір қажет.  **VOID нөмірі құпия емес: әдіс ашық және небәрі 1000 нөмір бар, сондықтан деректеріңізді күшті құпия сөз қорғайды**."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "각 [VOID] 앱에는 숨겨진 매개변수인 **VOID Secret(내부 비밀번호)**가 포함되어 있습니다。  특징: • 다양한 후보 중에서 선택됨; • 모든 기기에서 동일하게 생성됨; • 데이터에 저장되거나 네트워크로 전송되지 않음; • 앱 내부에서만 복호화가 가능하도록 함。  **비밀번호를 알고 있더라도 올바른 VOID Secret이 없으면 데이터는 계속 암호화된 상태로 남습니다。**"
+            "value" : "**VOID 번호**는 키를 도출하기 전에 비밀번호에 섞이는 추가 값입니다。  특징: • 1000개 번호 중 하나이며, 0은 아무것도 더하지 않음; • 모든 기기에서 동일하게 작동함; • 암호화된 데이터에 저장되지 않으며 어디로도 전송되지 않음; • 복호화하려면 같은 비밀번호와 같은 번호가 필요함。  **VOID 번호는 비밀이 아닙니다. 방식이 공개되어 있고 번호는 1000개뿐이므로, 데이터를 보호하는 것은 강력한 비밀번호입니다。**"
           }
         },
         "ky" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ар бир [VOID] колдонмосунда жашырын параметр — **VOID Secret (ички сырсөз)** — бар.  Өзгөчөлүктөрү: • Варианттардын чоң жыйнагынан тандалат; • Бардык түзмөктөрдө бирдей жаратылат; • Маалыматтарда сакталбайт же тармак аркылуу жөнөтүлбөйт; • Шифрди чечүүнү колдонмонун ичинде гана мүмкүн кылат.  **Сырсөз белгилүү болсо да, туура VOID Secret болбосо, маалыматтар шифрленген бойдон калат**."
+            "value" : "**VOID номери** — ачкыч түзүлгөнгө чейин сырсөзүңүзгө кошулуучу кошумча маани.  Өзгөчөлүктөрү: • 1000 номердин бири, 0 эч нерсе кошпойт; • Бардык түзмөктөрдө бирдей иштейт; • Шифрленген маалыматтарда сакталбайт жана эч жакка жөнөтүлбөйт; • Шифрди чечүү үчүн ошол эле сырсөз жана ошол эле номер керек.  **VOID номери сыр эмес: ыкма ачык жана болгону 1000 номер бар, ошондуктан маалыматтарыңызды күчтүү сырсөз коргойт**."
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Бүх [VOID] програм нуугдмал параметртэй — **VOID Secret (дотоод нууц үг)**.  Онцлогууд: • Олон тооны хувилбарын нэгийг сонгоно; • Бүх төхөөрөмж дээр ижилхэн үүсгэгддэг; • Өгөгдөлд хадгалагддаггүй, сүлжээгээр дамжуулагддаггүй; • Зөвхөн програмын доторхи шифр тайлалтыг боломжтой болгодог.  **Нууц үгийг мэдсэн ч зөв VOID Secret байхгүй бол өгөгдөл шифрлэгдсэн хэвээрээ үлдэнэ**."
+            "value" : "**VOID дугаар** нь түлхүүр үүсгэхээс өмнө таны нууц үгтэй хольдог нэмэлт утга юм.  Онцлогууд: • 1000 дугаарын нэг, 0 юу ч нэмэхгүй; • Бүх төхөөрөмж дээр ижилхэн ажиллана; • Шифрлэгдсэн өгөгдөлд хадгалагдахгүй, хаашаа ч илгээгдэхгүй; • Шифр тайлахад ижил нууц үг, ижил дугаар хэрэгтэй.  **VOID дугаар нууц биш: арга нь нээлттэй бөгөөд ердөө 1000 дугаар байгаа тул таны өгөгдлийг хүчтэй нууц үг хамгаална**."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Setiap aplikasi [VOID] mengandungi parameter tersembunyi — **VOID Secret (kata laluan dalaman)**.  Ciri:  • Dipilih daripada set variasi yang besar; • Dihasilkan sama pada semua peranti; • Tidak disimpan dalam data atau dihantar melalui rangkaian; • Membolehkan penyahsulitan hanya di dalam aplikasi.  **Walaupun kata laluan diketahui, tanpa VOID Secret yang betul data kekal tersulit.**"
+            "value" : "**Nombor VOID** ialah nilai tambahan yang dicampurkan ke dalam kata laluan anda sebelum kunci diterbitkan.  Ciri:  • Salah satu daripada 1,000 nombor, 0 tidak menambah apa-apa; • Berfungsi sama pada semua peranti; • Tidak disimpan dalam data tersulit dan tidak dihantar ke mana-mana; • Penyahsulitan memerlukan kata laluan dan nombor yang sama.  **Nombor VOID bukan rahsia: kaedahnya terbuka dan hanya ada 1,000 nombor, jadi yang melindungi data anda ialah kata laluan yang kuat.**"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hver [VOID]-app inneholder en skjult parameter — **VOID Secret (internt passord)**.  Egenskaper: • Valgt fra et stort utvalg varianter; • Genereres likt på alle enheter; • Lagrer ikke data og sendes ikke over nettverket; • Gjør dekryptering mulig kun i appen.  **Selv om passordet er kjent, forblir data kryptert uten riktig VOID Secret.**"
+            "value" : "**VOID-nummeret** er en ekstra verdi som blandes inn i passordet ditt før nøkkelen avledes.  Egenskaper: • Ett av 1000 numre, 0 legger ikke til noe; • Fungerer likt på alle enheter; • Lagres ikke i de krypterte dataene og sendes ingen steder; • Dekryptering krever samme passord og samme nummer.  **VOID-nummeret er ingen hemmelighet: metoden er åpen og det finnes bare 1000 numre, så det er et sterkt passord som beskytter dataene dine.**"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elke [VOID]-app bevat een verborgen parameter — **VOID Secret (intern wachtwoord)**.  Kenmerken: • Gekozen uit een groot aantal varianten; • Wordt op alle apparaten identiek gegenereerd; • Wordt niet opgeslagen in gegevens of via het netwerk verzonden; • Maakt ontsleuteling alleen binnen de app mogelijk.  **Zelfs als het wachtwoord bekend is, blijven de gegevens zonder de juiste VOID Secret versleuteld.**"
+            "value" : "Het **VOID-nummer** is een extra waarde die door je wachtwoord wordt gemengd voordat de sleutel wordt afgeleid.  Kenmerken: • Een van 1.000 nummers, 0 voegt niets toe; • Werkt op alle apparaten hetzelfde; • Wordt niet opgeslagen in de versleutelde gegevens en nergens heen gestuurd; • Ontsleutelen vereist hetzelfde wachtwoord en hetzelfde nummer.  **Het VOID-nummer is geen geheim: de methode is open en er zijn maar 1.000 nummers, dus wat je gegevens beschermt is een sterk wachtwoord.**"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Każda aplikacja [VOID] zawiera ukryty parametr — **VOID Secret (wewnętrzne hasło)**.  Cechy: • Wybierany z dużego zestawu wariantów; • Generowany identycznie na wszystkich urządzeniach; • Nie jest przechowywany w danych ani przesyłany przez sieć; • Umożliwia odszyfrowanie wyłącznie w aplikacji.  **Nawet jeśli hasło jest znane, bez poprawnego VOID Secret dane pozostają zaszyfrowane.**"
+            "value" : "**Numer VOID** to dodatkowa wartość dodawana do hasła przed wyprowadzeniem klucza.  Cechy: • Jeden z 1000 numerów, 0 nic nie dodaje; • Działa tak samo na wszystkich urządzeniach; • Nie jest zapisywany w zaszyfrowanych danych ani nigdzie wysyłany; • Do odszyfrowania potrzebne są to samo hasło i ten sam numer.  **Numer VOID nie jest tajemnicą: metoda jest otwarta, a numerów jest tylko 1000, więc dane chroni silne hasło.**"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cada aplicativo [VOID] contém um parâmetro oculto — **VOID Secret (senha interna)**.  Características: • Selecionado a partir de um grande conjunto de variantes; • Gerado de forma idêntica em todos os dispositivos; • Não é armazenado nos dados nem transmitido pela rede; • Permite a descriptografia somente dentro do aplicativo.  **Mesmo conhecendo a senha, sem o VOID Secret correto os dados permanecem criptografados.**"
+            "value" : "O **número VOID** é um valor adicional misturado à sua senha antes de derivar a chave.  Características: • Um entre 1.000 números, o 0 não adiciona nada; • Funciona da mesma forma em todos os dispositivos; • Não é armazenado nos dados criptografados nem enviado a lugar nenhum; • Para descriptografar, são necessários a mesma senha e o mesmo número.  **O número VOID não é um segredo: o método é aberto e existem apenas 1.000 números, então o que protege seus dados é uma senha forte.**"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fiecare aplicație [VOID] conține un parametru ascuns — **VOID Secret (parola internă)**.  Caracteristici: • Selectat dintr-un set mare de variante; • Generat identic pe toate dispozitivele; • Nu este stocat în date și nu este transmis prin rețea; • Permite decriptarea doar în aplicație.  **Chiar dacă parola este cunoscută, fără VOID Secret-ul corect datele rămân criptate.**"
+            "value" : "**Numărul VOID** este o valoare suplimentară amestecată în parola ta înainte de derivarea cheii.  Caracteristici: • Unul dintre 1.000 de numere, 0 nu adaugă nimic; • Funcționează la fel pe toate dispozitivele; • Nu este stocat în datele criptate și nu este trimis nicăieri; • Decriptarea necesită aceeași parolă și același număr.  **Numărul VOID nu este un secret: metoda este deschisă și există doar 1.000 de numere, așa că datele tale sunt protejate de o parolă puternică.**"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Каждое приложение [VOID] содержит скрытый параметр — **VOID Secret (внутренний пароль)**.  Особенности: • выбирается из большого набора вариантов; • одинаково генерируется на всех устройствах; • не сохраняется в данных и не передаётся по сети; • делает расшифровку возможной только внутри приложения.  **Даже при знании пароля, без правильного VOID Secret данные остаются зашифрованными**."
+            "value" : "**Номер VOID** — это дополнительное значение, которое подмешивается к паролю перед получением ключа.  Особенности: • один из 1000 номеров, 0 ничего не добавляет; • одинаково работает на всех устройствах; • не хранится в зашифрованных данных и никуда не передаётся; • для расшифровки нужны тот же пароль и тот же номер.  **Номер VOID не секрет: метод открыт, а номеров всего 1000, поэтому данные защищает надёжный пароль**."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Každá aplikácia [VOID] obsahuje skrytý parameter — **VOID Secret (interné heslo)**.  Vlastnosti: • Vyberá sa z veľkého množstva variantov; • Generuje sa rovnako na všetkých zariadeniach; • Neukladá sa v dátach ani sa neposiela cez sieť; • Umožňuje dešifrovanie len v rámci aplikácie.  **Aj keď je heslo známe, bez správneho VOID Secret zostanú dáta zašifrované.**"
+            "value" : "**Číslo VOID** je doplnková hodnota, ktorá sa pred odvodením kľúča primieša k vášmu heslu.  Vlastnosti: • Jedno z 1000 čísel, 0 nepridáva nič; • Funguje rovnako na všetkých zariadeniach; • Neukladá sa do zašifrovaných dát a nikam sa neposiela; • Na dešifrovanie je potrebné rovnaké heslo a rovnaké číslo.  **Číslo VOID nie je tajomstvo: metóda je otvorená a čísel je len 1000, takže dáta chráni silné heslo.**"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Varje [VOID]-app innehåller en dold parameter — **VOID Secret (internt lösenord)**.  Egenskaper: • Väljs från ett stort antal varianter; • Genereras identiskt på alla enheter; • Lagrar inte data och skickas inte över nätverket; • Gör dekryptering möjlig endast i appen.  **Även om lösenordet är känt förblir data krypterade utan rätt VOID Secret.**"
+            "value" : "**VOID-numret** är ett extra värde som blandas in i ditt lösenord innan nyckeln härleds.  Egenskaper: • Ett av 1 000 nummer, 0 lägger inte till något; • Fungerar likadant på alla enheter; • Lagras inte i de krypterade data och skickas ingenstans; • Dekryptering kräver samma lösenord och samma nummer.  **VOID-numret är ingen hemlighet: metoden är öppen och det finns bara 1 000 nummer, så det är ett starkt lösenord som skyddar dina data.**"
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kila programu ya [VOID] ina kigezo kilichofichwa — **VOID Secret (nenosiri la ndani)**.  Vipengele: • Inachaguliwa kutoka seti kubwa ya chaguzi; • Inazalishwa kwa njia ile ile kwenye vifaa vyote; • Haihifadhiwi katika data au kupitishwa kupitia mtandao; • Inafanya usimbuaji fiche uwezekane ndani ya programu tu.  **Hata kama nenosiri linajulikana, bila VOID Secret sahihi, data inabaki imesimbwa**."
+            "value" : "**Nambari ya VOID** ni thamani ya ziada inayochanganywa na nenosiri lako kabla ya ufunguo kutengenezwa.  Vipengele: • Moja kati ya nambari 1000, 0 haiongezi chochote; • Inafanya kazi kwa njia ile ile kwenye vifaa vyote; • Haihifadhiwi katika data iliyosimbwa na haitumwi popote; • Kusimbua kunahitaji nenosiri lile lile na nambari ile ile.  **Nambari ya VOID si siri: mbinu iko wazi na kuna nambari 1000 tu, kwa hiyo kinacholinda data yako ni nenosiri imara**."
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ҳар барномаи [VOID] параметри пинҳонӣ дорад — **VOID Secret (рамзи дохилӣ)**.  Хусусиятҳо: • Аз маҷмӯи бузурги вариантҳо интихоб мешавад; • Дар ҳамаи дастгоҳҳо якхела тавлид мешавад; • Дар маълумот нигоҳ дошта намешавад ва тавассути шабака интиқол дода намешавад; • Рамзкушоиро танҳо дар дохили барнома имконпазир мегардонад.  **Ҳатто агар рамз маълум бошад, бидуни VOID Secret дуруст, маълумот рамзшуда боқӣ мемонад**."
+            "value" : "**Рақами VOID** арзиши иловагӣест, ки пеш аз сохтани калид ба рамзи шумо омехта мешавад.  Хусусиятҳо: • Яке аз 1000 рақам, 0 чизе илова намекунад; • Дар ҳамаи дастгоҳҳо якхела кор мекунад; • Дар маълумоти рамзгузоришуда нигоҳ дошта намешавад ва ба ҳеҷ куҷо фиристода намешавад; • Барои рамзкушоӣ ҳамон рамз ва ҳамон рақам лозим аст.  **Рақами VOID сир нест: усул кушода аст ва ҳамагӣ 1000 рақам вуҷуд дорад, бинобар ин маълумоти шуморо рамзи боэътимод ҳифз мекунад**."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แอป [VOID] แต่ละตัวมีพารามิเตอร์ที่ซ่อนอยู่ — **VOID Secret (รหัสผ่านภายใน)**.  คุณสมบัติ: • เลือกจากชุดตัวเลือกจำนวนมาก; • ถูกสร้างขึ้นเหมือนกันในทุกอุปกรณ์; • ไม่ถูกจัดเก็บในข้อมูลหรือส่งผ่านเครือข่าย; • ทำให้ถอดรหัสได้เฉพาะภายในแอปเท่านั้น.  **แม้จะรู้รหัสผ่าน แต่หากไม่มี VOID Secret ที่ถูกต้อง ข้อมูลยังคงถูกเข้ารหัสอยู่**."
+            "value" : "**หมายเลข VOID** คือค่าเพิ่มเติมที่ผสมเข้ากับรหัสผ่านของคุณก่อนสร้างกุญแจ.  คุณสมบัติ: • เป็นหนึ่งใน 1000 หมายเลข โดย 0 จะไม่เพิ่มอะไรเลย; • ทำงานเหมือนกันในทุกอุปกรณ์; • ไม่ถูกจัดเก็บในข้อมูลที่เข้ารหัสและไม่ถูกส่งไปที่ใด; • การถอดรหัสต้องใช้รหัสผ่านเดิมและหมายเลขเดิม.  **หมายเลข VOID ไม่ใช่ความลับ: วิธีการเปิดเผย และมีเพียง 1000 หมายเลข ดังนั้นสิ่งที่ปกป้องข้อมูลของคุณคือรหัสผ่านที่รัดกุม**."
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her [VOID] programmasynda gizlin parametr bar — **VOID Secret (içerki açar söz)**.  Aýratynlyklar: • Köp sanly mümkinçilikden saýlanýar; • Ähli enjamlarda birmeňzeş döredilýär; • Maglumatlarda saklanmaýar ýa-da tor arkaly iberilmeýär; • Şifri diňe programma içinde çözüp bolýar.  **Açar söz belli hem bolsa, dogry VOID Secret bolmasa, maglumatlar şifrli galýar**."
+            "value" : "**VOID belgisi** açar döredilmezden öň açar sözüňize goşulýan goşmaça bahadyr.  Aýratynlyklar: • 1000 belginiň biri, 0 hiç zat goşmaýar; • Ähli enjamlarda birmeňzeş işleýär; • Şifrlenen maglumatlarda saklanmaýar we hiç ýere iberilmeýär; • Şifri çözmek üçin şol bir açar söz we şol bir belgi gerek.  **VOID belgisi gizlin däl: usul açyk we bary-ýogy 1000 belgi bar, şonuň üçin maglumatlaryňyzy berk açar söz goraýar**."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her [VOID] uygulaması, gizli bir parametre içerir — **VOID Secret (iç parola)**.  Özellikler: • Geniş bir varyasyon kümesinden seçilir; • Tüm cihazlarda aynı şekilde üretilir; • Verilerde saklanmaz veya ağ üzerinden iletilmez; • Yalnızca uygulama içinde çözmeyi mümkün kılar.  **Parola bilinse bile, doğru VOID Secret olmadan veriler şifreli kalır.**"
+            "value" : "**VOID numarası**, anahtar türetilmeden önce parolanıza karıştırılan ek bir değerdir.  Özellikler: • 1.000 numaradan biri, 0 hiçbir şey eklemez; • Tüm cihazlarda aynı şekilde çalışır; • Şifreli verilerde saklanmaz ve hiçbir yere gönderilmez; • Şifreyi çözmek için aynı parola ve aynı numara gerekir.  **VOID numarası bir sır değildir: yöntem açıktır ve yalnızca 1.000 numara vardır, bu yüzden verilerinizi güçlü bir parola korur.**"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Кожен застосунок [VOID] містить прихований параметр — **VOID Secret (внутрішній пароль)**.  Особливості: • обирається з великого набору варіантів; • генерується однаково на всіх пристроях; • не зберігається в даних і не передається мережею; • уможливлює розшифрування лише всередині застосунку.  **Навіть знаючи пароль, без правильного VOID Secret дані залишаються зашифрованими**."
+            "value" : "**Номер VOID** — це додаткове значення, яке домішується до пароля перед отриманням ключа.  Особливості: • один із 1000 номерів, 0 нічого не додає; • однаково працює на всіх пристроях; • не зберігається в зашифрованих даних і нікуди не передається; • для розшифрування потрібні той самий пароль і той самий номер.  **Номер VOID не є секретом: метод відкритий, а номерів лише 1000, тому дані захищає надійний пароль**."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ہر [VOID] ایپلیکیشن میں ایک پوشیدہ پیرامیٹر ہے — **VOID Secret (اندرونی پاس ورڈ)**۔  خصوصیات: • اختیارات کے ایک بڑے مجموعے سے منتخب کیا جاتا ہے؛ • تمام آلات پر یکساں طور پر تیار ہوتا ہے؛ • ڈیٹا میں محفوظ نہیں ہوتا اور نیٹ ورک پر منتقل نہیں ہوتا؛ • صرف ایپلیکیشن کے اندر ڈیکرپشن ممکن بناتا ہے۔  **اگر پاس ورڈ معلوم بھی ہو، درست VOID Secret کے بغیر ڈیٹا انکرپٹڈ رہتا ہے**۔"
+            "value" : "**VOID نمبر** ایک اضافی قدر ہے جو کلید بنانے سے پہلے آپ کے پاس ورڈ میں ملائی جاتی ہے۔  خصوصیات: • 1000 نمبروں میں سے ایک، 0 کچھ شامل نہیں کرتا؛ • تمام آلات پر یکساں کام کرتا ہے؛ • انکرپٹڈ ڈیٹا میں محفوظ نہیں ہوتا اور کہیں نہیں بھیجا جاتا؛ • ڈیکرپشن کے لیے وہی پاس ورڈ اور وہی نمبر درکار ہے۔  **VOID نمبر کوئی راز نہیں: طریقہ کھلا ہے اور صرف 1000 نمبر ہیں، اس لیے آپ کے ڈیٹا کی حفاظت ایک مضبوط پاس ورڈ کرتا ہے**۔"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Har bir [VOID] dasturida yashirin parametr mavjud — **VOID Secret (ichki parol)**.  Xususiyatlar: • Variantlarning katta to'plamidan tanlanadi; • Barcha qurilmalarda bir xil tarzda yaratiladi; • Ma'lumotlarda saqlanmaydi yoki tarmoq orqali uzatilmaydi; • Faqat dastur ichida shifr ochishni mumkin qiladi.  **Parol ma'lum bo'lsa ham, to'g'ri VOID Secret bo'lmasa, ma'lumotlar shifrlangan holda qoladi**."
+            "value" : "**VOID raqami** — kalit yaratilishidan oldin parolingizga qo'shiladigan qo'shimcha qiymat.  Xususiyatlar: • 1000 ta raqamdan biri, 0 hech narsa qo'shmaydi; • Barcha qurilmalarda bir xil ishlaydi; • Shifrlangan ma'lumotlarda saqlanmaydi va hech qayerga yuborilmaydi; • Shifrni ochish uchun o'sha parol va o'sha raqam kerak.  **VOID raqami sir emas: usul ochiq va atigi 1000 ta raqam bor, shuning uchun ma'lumotlaringizni kuchli parol himoya qiladi**."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mỗi ứng dụng [VOID] đều chứa một tham số ẩn — **VOID Secret (mật khẩu nội bộ)**.  Đặc điểm: • Được chọn từ tập hợp rất lớn các biến thể; • Được tạo giống nhau trên mọi thiết bị; • Không lưu trong dữ liệu hay truyền qua mạng; • Khiến việc giải mã chỉ khả thi bên trong ứng dụng.  **Ngay cả khi biết mật khẩu, nếu thiếu VOID Secret chính xác thì dữ liệu vẫn được mã hóa.**"
+            "value" : "**Số VOID** là một giá trị bổ sung được trộn vào mật khẩu của bạn trước khi tạo khóa.  Đặc điểm: • Một trong 1.000 số, số 0 không thêm gì; • Hoạt động giống nhau trên mọi thiết bị; • Không được lưu trong dữ liệu đã mã hóa và không được gửi đi đâu; • Giải mã cần đúng mật khẩu và đúng số đó.  **Số VOID không phải là bí mật: phương pháp là công khai và chỉ có 1.000 số, vì vậy thứ bảo vệ dữ liệu của bạn là một mật khẩu mạnh.**"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每个 [VOID] 应用都包含一个隐藏参数—**VOID Secret（内部密码）**。  特点： • 从大量选项中挑选； • 在所有设备上以相同方式生成； • 不会存储在数据中或通过网络传输； • 只能在应用内进行解密。  **即使知道密码，没有正确的 VOID Secret 数据也会保持加密状态。**"
+            "value" : "**VOID 编号**是在派生密钥之前混入密码的附加值。  特点： • 从 1000 个编号中选择一个，0 不添加任何内容； • 在所有设备上效果相同； • 不会存储在加密数据中，也不会发送到任何地方； • 解密需要相同的密码和相同的编号。  **VOID 编号不是秘密：方法是公开的，且只有 1000 个编号，因此保护数据的是强密码。**"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每個 [VOID] 應用都包含一個隱藏引數——**VOID Secret（內部密碼）**。  特點： • 從大量選項中挑選； • 在所有裝置上以相同方式生成； • 不會儲存在資料中或透過網路傳輸； • 只能在應用內進行解密。  **即使知道密碼，沒有正確的 VOID Secret 資料也會保持加密狀態。**"
+            "value" : "**VOID 編號**是在衍生金鑰之前混入密碼的附加值。  特點： • 從 1000 個編號中選擇一個，0 不新增任何內容； • 在所有裝置上效果相同； • 不會儲存在加密資料中，也不會傳送到任何地方； • 解密需要相同的密碼和相同的編號。  **VOID 編號不是祕密：方法是公開的，且只有 1000 個編號，因此保護資料的是強密碼。**"
           }
         }
       }
@@ -2937,289 +2937,289 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "رقم VOID"
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID nömrəsi"
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Нумар VOID"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID নম্বর"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Número VOID"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Číslo VOID"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID-nummer"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "VOID-Nummer"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Αριθμός VOID"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID Number"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pimienta»"
+            "value" : "Número VOID"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "شماره VOID"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID-numero"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID « Pepper »"
+            "value" : "Numéro VOID"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "מספר VOID"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «पेपर»"
+            "value" : "VOID नंबर"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID broj"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID-szám"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID համար"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Nomor VOID"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID „Pepper“"
+            "value" : "VOID-númer"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Numero VOID"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID「ペッパー」"
+            "value" : "VOID 番号"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID ნომერი"
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID нөмірі"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "VOID 번호"
           }
         },
         "ky" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID номери"
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID дугаар"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Nombor VOID"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID-nummer"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "VOID-nummer"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Numer VOID"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "Número VOID"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Număr VOID"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Перец»"
+            "value" : "Номер VOID"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Číslo VOID"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "VOID-nummer"
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Nambari ya VOID"
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "Рақами VOID"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "หมายเลข VOID"
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID belgisi"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "VOID numarası"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Перець»"
+            "value" : "Номер VOID"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID نمبر"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID «Pepper»"
+            "value" : "VOID raqami"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "Số VOID"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "VOID 编号"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "VOID \"Pepper\""
+            "value" : "VOID 編號"
           }
         }
       }
@@ -17649,289 +17649,289 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**يعزز VOID المفتاح التشفيري** بإضافة مكوّن داخلي مخفي.  قيمة 0 تعني إجراء التشفير بدون VOID.  **رقم VOID يؤثر فقط على اختيار المتغير**، وليس على مستوى الحماية."
+            "value" : "**يمزج VOID قيمة إضافية مع كلمة المرور** قبل اشتقاق المفتاح.  القيمة 0 تعني أن التشفير يتم بدون VOID.  **يتطلب فك التشفير الرقم نفسه**، لكنه ليس سراً ولا يغني عن كلمة مرور قوية."
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID gizli daxili komponent əlavə etməklə kriptoqrafik açarı gücləndirir.**  0 dəyəri şifrələmənin VOID olmadan aparıldığını göstərir.  **VOID nömrəsi yalnız variant seçiminə təsir edir**, qoruma səviyyəsinə yox."
+            "value" : "**VOID açar yaradılmazdan əvvəl şifrənizə əlavə dəyər qarışdırır**.  0 dəyəri şifrələmənin VOID olmadan aparıldığını bildirir.  **Deşifrə üçün eyni nömrə lazımdır**, lakin o sirr deyil və güclü şifrəni əvəz etmir."
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID умацоўвае крыптаграфічны ключ**, дадаючы схаваны ўнутраны кампанент.  Значэнне 0 азначае, што шыфраванне выконваецца без VOID.  **Нумар VOID уплывае толькі на выбар варыянту**, але не на ўзровень абароны."
+            "value" : "**VOID дадае да пароля дадатковае значэнне** перад стварэннем ключа.  Значэнне 0 азначае, што шыфраванне выконваецца без VOID.  **Для расшыфроўкі патрэбны той жа нумар**, але ён не сакрэт і не замяняе надзейны пароль."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID ক্রিপ্টোগ্রাফিক কী উন্নত করে** একটি লুকানো অভ্যন্তরীণ উপাদান যোগ করে।  0 মান মানে VOID ছাড়াই এনক্রিপশন সম্পাদিত হয়।  **VOID নম্বর শুধুমাত্র বৈচিত্র্য নির্বাচনকে প্রভাবিত করে**, সুরক্ষার মাত্রাকে নয়।"
+            "value" : "**VOID কী তৈরির আগে আপনার পাসওয়ার্ডের সঙ্গে একটি অতিরিক্ত মান মেশায়**।  0 মান মানে এনক্রিপশন VOID ছাড়াই করা হয়।  **ডিক্রিপশনের জন্য একই নম্বর প্রয়োজন**, তবে এটি গোপন নয় এবং শক্তিশালী পাসওয়ার্ডের বিকল্প নয়।"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID reforça la clau criptogràfica** afegint un component intern ocult.  Un valor de 0 significa que el xifrat es fa sense VOID.  **El número VOID només afecta la selecció de la variant**, no el nivell de protecció."
+            "value" : "**VOID barreja un valor addicional amb la contrasenya** abans de derivar la clau.  El valor 0 vol dir que el xifratge es fa sense VOID.  **Per desxifrar cal el mateix número**, però no és un secret i no substitueix una contrasenya forta."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID posiluje kryptografický klíč** přidáním skryté vnitřní součásti.  Hodnota 0 znamená, že šifrování probíhá bez VOIDu.  **Číslo VOID ovlivňuje pouze výběr varianty**, nikoli úroveň ochrany."
+            "value" : "**VOID přimíchá k heslu doplňkovou hodnotu** před odvozením klíče.  Hodnota 0 znamená, že se šifruje bez VOID.  **K dešifrování je potřeba stejné číslo**, ale není to tajemství a silné heslo nenahrazuje."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID styrker den kryptografiske nøgle** ved at tilføje en skjult intern komponent.  0 betyder, at kryptering udføres uden VOID.  **VOID-nummeret påvirker kun valg af variant**, ikke beskyttelsesniveauet."
+            "value" : "**VOID blander en ekstra værdi ind i din adgangskode**, før nøglen udledes.  Værdien 0 betyder, at krypteringen sker uden VOID.  **Dekryptering kræver samme nummer**, men det er ikke en hemmelighed og erstatter ikke en stærk adgangskode."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID verstärkt den kryptografischen Schlüssel**, indem es eine versteckte interne Komponente hinzufügt.  Der Wert 0 bedeutet, dass ohne VOID verschlüsselt wird.  **Die VOID-Nummer beeinflusst nur die Variantenwahl**, nicht das Schutzniveau."
+            "value" : "**VOID mischt einen zusätzlichen Wert in Ihr Passwort**, bevor der Schlüssel abgeleitet wird.  Der Wert 0 bedeutet, dass ohne VOID verschlüsselt wird.  **Zum Entschlüsseln ist dieselbe Nummer nötig**, sie ist aber kein Geheimnis und ersetzt kein starkes Passwort."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το **VOID ενισχύει το κρυπτογραφικό κλειδί** προσθέτοντας ένα κρυφό εσωτερικό στοιχείο.  0 σημαίνει ότι η κρυπτογράφηση γίνεται χωρίς VOID.  **Ο αριθμός VOID επηρεάζει μόνο την επιλογή παραλλαγής**, όχι το επίπεδο προστασίας."
+            "value" : "**Το VOID αναμειγνύει μια πρόσθετη τιμή με τον κωδικό πρόσβασης** πριν από την παραγωγή του κλειδιού.  Η τιμή 0 σημαίνει ότι η κρυπτογράφηση γίνεται χωρίς VOID.  **Για την αποκρυπτογράφηση χρειάζεται ο ίδιος αριθμός**, αλλά δεν είναι μυστικό και δεν αντικαθιστά έναν ισχυρό κωδικό."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID enhances the cryptographic key** by adding a hidden internal component.  A value of 0 means encryption is performed without VOID.  **The VOID number only affects the variant selection**, not the level of protection."
+            "value" : "**VOID mixes an extra value into your password** before the key is derived.  A value of 0 means encryption is performed without VOID.  **Decryption needs the same number**, but it is not a secret and does not replace a strong password."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID refuerza la clave criptográfica** al añadir un componente interno oculto.  Un valor de 0 significa que el cifrado se realiza sin VOID.  **El número de VOID solo afecta a la selección de la variante**, no al nivel de protección."
+            "value" : "**VOID mezcla un valor adicional con la contraseña** antes de derivar la clave.  El valor 0 significa que el cifrado se realiza sin VOID.  **Para descifrar se necesita el mismo número**, pero no es un secreto ni sustituye a una contraseña segura."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID کلید رمزنگاری را** با افزودن یک مؤلفه داخلی پنهان **بهبود می‌بخشد**.  مقدار ۰ به معنای رمزگذاری بدون VOID است.  **عدد VOID فقط بر انتخاب نوع تأثیر می‌گذارد**، نه بر سطح حفاظت."
+            "value" : "**VOID پیش از ساخت کلید یک مقدار اضافی را با رمز عبور شما ترکیب می‌کند**.  مقدار 0 یعنی رمزنگاری بدون VOID انجام می‌شود.  **برای رمزگشایی همان شماره لازم است**، اما راز نیست و جایگزین رمز عبور قوی نمی‌شود."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID vahvistaa kryptografista avainta** lisäämällä piilotetun sisäisen komponentin.  0 tarkoittaa, että salaus tehdään ilman VOIDia.  **VOID-numero vaikuttaa vain variantin valintaan**, ei suojauksen tasoon."
+            "value" : "**VOID sekoittaa salasanaasi lisäarvon** ennen avaimen johtamista.  Arvo 0 tarkoittaa, että salaus tehdään ilman VOIDia.  **Purkamiseen tarvitaan sama numero**, mutta se ei ole salaisuus eikä korvaa vahvaa salasanaa."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID renforce la clé cryptographique** en ajoutant une composante interne cachée.  Une valeur de 0 signifie que le chiffrement est effectué sans VOID.  **Le numéro VOID influence uniquement le choix de la variante**, et non le niveau de protection."
+            "value" : "**VOID mélange une valeur supplémentaire à votre mot de passe** avant la dérivation de la clé.  La valeur 0 signifie que le chiffrement se fait sans VOID.  **Le déchiffrement exige le même numéro**, mais ce n'est pas un secret et il ne remplace pas un mot de passe robuste."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID משפר את המפתח הקריפטוגרפי** על ידי הוספת רכיב פנימי נסתר.  ערך 0 משמעו שההצפנה מבוצעת ללא VOID.  **מספר ה-VOID משפיע רק על בחירת הגרסה**, לא על רמת ההגנה."
+            "value" : "**VOID משלב ערך נוסף בסיסמה שלך** לפני יצירת המפתח.  הערך 0 פירושו שההצפנה מתבצעת ללא VOID.  **לפענוח נדרש אותו מספר**, אך הוא אינו סוד ואינו מחליף סיסמה חזקה."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID एक छिपा हुआ आंतरिक घटक जोड़कर क्रिप्टोग्राफ़िक कुंजी को बढ़ाता है।  मान 0 होने पर एन्क्रिप्शन VOID के बिना किया जाता है।  VOID संख्या केवल वेरिएंट चयन को प्रभावित करती है, सुरक्षा के स्तर को नहीं।**"
+            "value" : "**VOID कुंजी बनाने से पहले आपके पासवर्ड में एक अतिरिक्त मान मिलाता है**।  0 का मतलब है कि एन्क्रिप्शन VOID के बिना होता है।  **डिक्रिप्शन के लिए वही नंबर चाहिए**, लेकिन यह कोई रहस्य नहीं है और मज़बूत पासवर्ड की जगह नहीं लेता।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID pojačava kriptografski ključ** dodavanjem skrivenog internog elementa.  Vrijednost 0 znači da se šifriranje izvodi bez VOID-a.  **Broj VOID utječe samo na odabir varijante**, ne na razinu zaštite."
+            "value" : "**VOID u vašu lozinku umiješa dodatnu vrijednost** prije izvođenja ključa.  Vrijednost 0 znači da se šifrira bez VOID-a.  **Za dešifriranje je potreban isti broj**, ali on nije tajna i ne zamjenjuje jaku lozinku."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A **VOID megerősíti a kriptográfiai kulcsot** egy rejtett belső komponens hozzáadásával.  0 érték esetén a titkosítás VOID nélkül történik.  **A VOID szám csak a variáns kiválasztását befolyásolja**, a védelem szintjét nem."
+            "value" : "**A VOID egy kiegészítő értéket kever a jelszavához** a kulcs előállítása előtt.  A 0 érték azt jelenti, hogy a titkosítás VOID nélkül történik.  **A visszafejtéshez ugyanaz a szám kell**, de ez nem titok, és nem helyettesíti az erős jelszót."
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID-ը գաղտնաբառին ավելացնում է ներքին գաղտնի բաղադրիչ և ուժեղացնում է կրիպտոգրաֆիկ բանալին.** 0 արժեքը նշանակում է, որ կոդավորումը կատարվում է առանց VOID-ի.  **VOID-ի համար ընտրված թիվը ազդում է միայն տարբերակի վրա**, ոչ թե պաշտպանության մակարդակի."
+            "value" : "**VOID-ը բանալին ստեղծելուց առաջ ձեր գաղտնաբառին լրացուցիչ արժեք է խառնում**.  0 արժեքը նշանակում է, որ կոդավորումը կատարվում է առանց VOID-ի.  **Ապակոդավորման համար անհրաժեշտ է նույն համարը**, բայց այն գաղտնիք չէ և չի փոխարինում ուժեղ գաղտնաբառին."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID memperkuat kunci kriptografis** dengan menambahkan komponen internal tersembunyi.  0 berarti enkripsi dilakukan tanpa VOID.  **Angka VOID hanya memengaruhi pemilihan varian**, bukan tingkat perlindungan."
+            "value" : "**VOID mencampurkan nilai tambahan ke kata sandi Anda** sebelum kunci diturunkan.  Nilai 0 berarti enkripsi dilakukan tanpa VOID.  **Dekripsi memerlukan nomor yang sama**, tetapi nomor ini bukan rahasia dan tidak menggantikan kata sandi yang kuat."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID styrkir kryptógrafískan lykil** með því að bæta við falinni innri einingu.  0 þýðir að dulkóðun fer fram án VOID.  **VOID-númerið hefur aðeins áhrif á val á afbrigði**, ekki á verndarstig."
+            "value" : "**VOID blandar aukagildi inn í lykilorðið þitt** áður en lykillinn er leiddur út.  Gildið 0 þýðir að dulritað er án VOID.  **Til að afkóða þarf sama númer**, en það er ekki leyndarmál og kemur ekki í stað sterks lykilorðs."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID rafforza la chiave crittografica** aggiungendo una componente interna nascosta.  Un valore pari a 0 significa che la cifratura viene eseguita senza VOID.  **Il numero VOID influisce solo sulla scelta della variante**, non sul livello di protezione."
+            "value" : "**VOID mescola un valore aggiuntivo alla password** prima di derivare la chiave.  Il valore 0 significa che la cifratura avviene senza VOID.  **Per decifrare serve lo stesso numero**, ma non è un segreto e non sostituisce una password robusta."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID は隠された内部コンポーネントを加えることで暗号鍵を強化**します。  0 の値は、VOID なしで暗号化が行われることを意味します。  **VOID の数値はバリアントの選択にのみ影響し**、保護レベルは変わりません。"
+            "value" : "**VOID は鍵を導出する前にパスワードへ追加の値を混ぜ込みます**。  値 0 は VOID なしで暗号化することを意味します。  **復号には同じ番号が必要です**が、秘密ではなく、強力なパスワードの代わりにはなりません。"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID აძლიერებს კრიპტოგრაფიულ გასაღებ კოდს**, რადგან მას დამატებით დამალულ შიდა კომპონენტს უმატებს.  0 ნიშნავს, რომ შიფრაცია VOID-ის გარეშე სრულდება.  **VOID-ის ნომერი მხოლოდ ვარიანტის არჩევას განსაზღვრავს** და არა დაცვის დონეს."
+            "value" : "**VOID გასაღების მიღებამდე თქვენს პაროლს დამატებით მნიშვნელობას ურევს**.  მნიშვნელობა 0 ნიშნავს, რომ დაშიფვრა VOID-ის გარეშე ხდება.  **დეშიფრაციისთვის საჭიროა იგივე ნომერი**, მაგრამ ის საიდუმლო არ არის და ძლიერ პაროლს არ ცვლის."
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID жасырын ішкі компонент қосу арқылы криптографиялық кілтті жақсартады**.  0 мәні шифрлаудың VOID-сіз орындалатынын білдіреді.  **VOID нөмірі тек нұсқа таңдауына әсер етеді**, қорғаныс деңгейіне емес."
+            "value" : "**VOID кілт жасалмас бұрын құпия сөзіңізге қосымша мән қосады**.  0 мәні шифрлау VOID-сыз орындалатынын білдіреді.  **Шифрды шешу үшін сол нөмір қажет**, бірақ ол құпия емес және күшті құпия сөзді алмастырмайды."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID는 숨겨진 내부 구성 요소를 추가하여 암호 키를 강화**합니다。  값이 0이면 VOID 없이 암호화를 수행함을 의미합니다。  **VOID 번호는 변형 선택에만 영향을 미치며**, 보호 수준은 바꾸지 않습니다。"
+            "value" : "**VOID는 키를 도출하기 전에 비밀번호에 추가 값을 섞습니다**。  값 0은 VOID 없이 암호화한다는 뜻입니다。  **복호화하려면 같은 번호가 필요하지만**, 비밀이 아니며 강력한 비밀번호를 대신하지 않습니다。"
           }
         },
         "ky" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID жашырын ички компонент кошуу аркылуу криптографиялык ачкычты жакшыртат**.  0 мааниси шифрлөөнүн VOID сиз аткарылаарын билдирет.  **VOID номери вариант тандоосуна гана таасир этет**, коргоо деңгээлине эмес."
+            "value" : "**VOID ачкыч түзүлгөнгө чейин сырсөзүңүзгө кошумча маани кошот**.  0 мааниси шифрлөө VOID-сиз аткарыларын билдирет.  **Шифрди чечүү үчүн ошол эле номер керек**, бирок ал сыр эмес жана күчтүү сырсөздүн ордун баспайт."
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID нь нуугдмал дотоод бүрэлдэхүүн нэмснээр криптографийн түлхүүрийг сайжруулдаг**.  0 утга нь шифрлэлт VOID-гүйгээр гүйцэтгэгдэнэ гэсэн утгатай.  **VOID дугаар зөвхөн хувилбар сонголтод нөлөөлдөг**, хамгаалалтын түвшинд биш."
+            "value" : "**VOID түлхүүр үүсгэхээс өмнө таны нууц үгэнд нэмэлт утга хольдог**.  0 утга нь шифрлэлтийг VOID-гүйгээр хийнэ гэсэн үг.  **Шифр тайлахад ижил дугаар хэрэгтэй**, гэхдээ энэ нь нууц биш бөгөөд хүчтэй нууц үгийг орлохгүй."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID mengukuhkan kunci kriptografi** dengan menambah komponen dalaman tersembunyi.  0 bermakna penyulitan dilakukan tanpa VOID.  **Nombor VOID hanya mempengaruhi pemilihan varian**, bukan tahap perlindungan."
+            "value" : "**VOID mencampurkan nilai tambahan ke dalam kata laluan anda** sebelum kunci diterbitkan.  Nilai 0 bermaksud penyulitan dilakukan tanpa VOID.  **Penyahsulitan memerlukan nombor yang sama**, tetapi ia bukan rahsia dan tidak menggantikan kata laluan yang kuat."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID forsterker den kryptografiske nøkkelen** ved å legge til en skjult intern komponent.  0 betyr at kryptering utføres uten VOID.  **VOID-nummeret påvirker kun valg av variant**, ikke sikkerhetsnivået."
+            "value" : "**VOID blander en ekstra verdi inn i passordet ditt** før nøkkelen avledes.  Verdien 0 betyr at krypteringen skjer uten VOID.  **Dekryptering krever samme nummer**, men det er ingen hemmelighet og erstatter ikke et sterkt passord."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID versterkt de cryptografische sleutel** door een verborgen interne component toe te voegen.  Een waarde van 0 betekent dat er wordt versleuteld zonder VOID.  **Het VOID-nummer beïnvloedt alleen de variantkeuze**, niet het beschermingsniveau."
+            "value" : "**VOID mengt een extra waarde door je wachtwoord** voordat de sleutel wordt afgeleid.  De waarde 0 betekent dat er zonder VOID wordt versleuteld.  **Ontsleutelen vereist hetzelfde nummer**, maar het is geen geheim en vervangt geen sterk wachtwoord."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID wzmacnia klucz kryptograficzny** poprzez dodanie ukrytego wewnętrznego komponentu.  0 oznacza, że szyfrowanie odbywa się bez VOID.  **Numer VOID wpływa jedynie na wybór wariantu**, nie na poziom ochrony."
+            "value" : "**VOID dodaje do hasła dodatkową wartość** przed wyprowadzeniem klucza.  Wartość 0 oznacza szyfrowanie bez VOID.  **Do odszyfrowania potrzebny jest ten sam numer**, ale nie jest on tajemnicą i nie zastępuje silnego hasła."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**O VOID reforça a chave criptográfica** adicionando um componente interno oculto.  Um valor 0 significa que a criptografia é realizada sem VOID.  **O número do VOID apenas afeta a escolha da variante**, não o nível de proteção."
+            "value" : "**O VOID mistura um valor adicional à sua senha** antes de derivar a chave.  O valor 0 significa que a criptografia é feita sem VOID.  **Para descriptografar, é necessário o mesmo número**, mas ele não é um segredo e não substitui uma senha forte."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID întărește cheia criptografică** adăugând o componentă internă ascunsă.  0 înseamnă că criptarea se face fără VOID.  **Numărul VOID influențează doar alegerea variantei**, nu și nivelul de protecție."
+            "value" : "**VOID amestecă o valoare suplimentară în parola ta** înainte de derivarea cheii.  Valoarea 0 înseamnă că criptarea se face fără VOID.  **Decriptarea necesită același număr**, dar acesta nu este un secret și nu înlocuiește o parolă puternică."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID усиливает криптографический ключ**, добавляя к нему скрытый внутренний компонент.  Значение 0 означает, что шифрование выполняется без VOID.  **Номер VOID влияет только на выбор варианта**, но не изменяет уровень защиты."
+            "value" : "**VOID подмешивает к паролю дополнительное значение** перед получением ключа.  Значение 0 означает, что шифрование выполняется без VOID.  **Для расшифровки нужен тот же номер**, но он не секрет и не заменяет надёжный пароль."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID posilňuje kryptografický kľúč** pridaním skrytej internej zložky.  0 znamená, že šifrovanie prebieha bez VOID-u.  **Číslo VOID ovplyvňuje iba výber variantu**, nie úroveň ochrany."
+            "value" : "**VOID primieša k heslu doplnkovú hodnotu** pred odvodením kľúča.  Hodnota 0 znamená, že sa šifruje bez VOID.  **Na dešifrovanie je potrebné rovnaké číslo**, no nie je to tajomstvo a silné heslo nenahrádza."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID förstärker den kryptografiska nyckeln** genom att lägga till en dold intern komponent.  Värdet 0 betyder att krypteringen utförs utan VOID.  **VOID-numret påverkar bara variantvalet**, inte skyddsnivån."
+            "value" : "**VOID blandar in ett extra värde i ditt lösenord** innan nyckeln härleds.  Värdet 0 betyder att krypteringen sker utan VOID.  **Dekryptering kräver samma nummer**, men det är ingen hemlighet och ersätter inte ett starkt lösenord."
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID huimarisha ufunguo wa kriptografia** kwa kuongeza kipengele cha ndani kilichofichwa.  Thamani ya 0 inamaanisha usimbaji fiche unafanywa bila VOID.  **Nambari ya VOID inaathiri tu uchaguzi wa toleo**, si kiwango cha ulinzi."
+            "value" : "**VOID huchanganya thamani ya ziada na nenosiri lako** kabla ya ufunguo kutengenezwa.  Thamani 0 inamaanisha usimbaji unafanywa bila VOID.  **Kusimbua kunahitaji nambari ile ile**, lakini si siri na haichukui nafasi ya nenosiri imara."
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID калиди криптографиро** бо илова кардани ҷузъи пинҳонии дохилӣ **беҳтар мекунад**.  Арзиши 0 маънои рамзгузорӣ бидуни VOID-ро дорад.  **Рақами VOID танҳо ба интихоби вариант таъсир мерасонад**, на ба сатҳи ҳимоя."
+            "value" : "**VOID пеш аз сохтани калид ба рамзи шумо арзиши иловагӣ омехта мекунад**.  Арзиши 0 маънои онро дорад, ки рамзгузорӣ бе VOID иҷро мешавад.  **Барои рамзкушоӣ ҳамон рақам лозим аст**, аммо он сир нест ва рамзи боэътимодро иваз намекунад."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID ช่วยเสริมความแข็งแรงให้คีย์เข้ารหัส** ด้วยการเพิ่มส่วนประกอบภายในที่ซ่อนอยู่.  0 หมายถึงการเข้ารหัสจะดำเนินการโดยไม่มี VOID.  **ตัวเลข VOID มีผลเพียงการเลือกรูปแบบ** ไม่ได้เพิ่มระดับการป้องกัน."
+            "value" : "**VOID ผสมค่าเพิ่มเติมเข้ากับรหัสผ่านของคุณ** ก่อนสร้างกุญแจ.  ค่า 0 หมายถึงการเข้ารหัสโดยไม่ใช้ VOID.  **การถอดรหัสต้องใช้หมายเลขเดิม** แต่หมายเลขนี้ไม่ใช่ความลับและใช้แทนรหัสผ่านที่รัดกุมไม่ได้."
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID gizlin içerki bölegi goşmak arkaly kriptografik açary güýçlendirýär**.  0 bahasy şifrlemäniň VOID-siz ýerine ýetirilýändigini aňladýar.  **VOID sany diňe görnüş saýlawyna täsir edýär**, gorag derejesine däl."
+            "value" : "**VOID açar döredilmezden öň açar sözüňize goşmaça baha goşýar**.  0 bahasy şifrlemäniň VOID-siz amala aşyrylýandygyny aňladýar.  **Şifri çözmek üçin şol bir belgi gerek**, ýöne ol gizlin däl we berk açar sözüň ornuny tutmaýar."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID, gizli bir iç bileşen ekleyerek kriptografik anahtarı güçlendirir**.  Değer 0 ise şifreleme VOID olmadan gerçekleştirilir.  **VOID sayısı sadece varyant seçimini etkiler**, korunma seviyesini değiştirmez."
+            "value" : "**VOID, anahtar türetilmeden önce parolanıza ek bir değer karıştırır**.  0 değeri, şifrelemenin VOID olmadan yapıldığı anlamına gelir.  **Şifreyi çözmek için aynı numara gerekir**, ancak bu bir sır değildir ve güçlü bir parolanın yerini tutmaz."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID посилює криптографічний ключ**, додаючи прихований внутрішній компонент.  0 означає, що шифрування виконується без VOID.  **Номер VOID впливає лише на вибір варіанта**, а не на рівень захисту."
+            "value" : "**VOID домішує до пароля додаткове значення** перед отриманням ключа.  Значення 0 означає, що шифрування виконується без VOID.  **Для розшифрування потрібен той самий номер**, але він не є секретом і не замінює надійний пароль."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID ایک پوشیدہ اندرونی جزو شامل کر کے کرپٹوگرافک کی کو بہتر بناتا ہے**۔  0 کی قدر کا مطلب ہے کہ انکرپشن VOID کے بغیر انجام دی جاتی ہے۔  **VOID نمبر صرف ویریئنٹ کے انتخاب پر اثر انداز ہوتا ہے**، تحفظ کی سطح پر نہیں۔"
+            "value" : "**VOID کلید بنانے سے پہلے آپ کے پاس ورڈ میں ایک اضافی قدر ملاتا ہے**۔  قدر 0 کا مطلب ہے کہ انکرپشن VOID کے بغیر ہوتی ہے۔  **ڈیکرپشن کے لیے وہی نمبر درکار ہے**، لیکن یہ راز نہیں اور مضبوط پاس ورڈ کا متبادل نہیں۔"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID yashirin ichki komponent qo'shib kriptografik kalitni kuchaytiradi**.  0 qiymati shifrlash VOID siz bajarilishini anglatadi.  **VOID raqami faqat variant tanloviga ta'sir qiladi**, himoya darajasiga emas."
+            "value" : "**VOID kalit yaratilishidan oldin parolingizga qo'shimcha qiymat qo'shadi**.  0 qiymati shifrlash VOID'siz bajarilishini bildiradi.  **Shifrni ochish uchun o'sha raqam kerak**, ammo u sir emas va kuchli parolning o'rnini bosmaydi."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID tăng cường khóa mật mã** bằng cách thêm thành phần nội bộ ẩn.  Giá trị 0 có nghĩa là mã hóa được thực hiện mà không có VOID.  **Số VOID chỉ ảnh hưởng đến việc chọn biến thể**, không thay đổi mức bảo vệ."
+            "value" : "**VOID trộn một giá trị bổ sung vào mật khẩu của bạn** trước khi tạo khóa.  Giá trị 0 nghĩa là mã hóa không dùng VOID.  **Giải mã cần đúng số đó**, nhưng nó không phải là bí mật và không thay thế được mật khẩu mạnh."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID 通过加入隐藏的内部组件来增强密钥**。  当数值为 0 时，表示在没有 VOID 的情况下进行加密。  **VOID 数字只影响变体选择**，不会改变防护等级。"
+            "value" : "**VOID 会在派生密钥之前向密码中混入一个附加值**。  值 0 表示加密时不使用 VOID。  **解密需要相同的编号**，但它不是秘密，也不能代替强密码。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**VOID 透過加入隱藏的內部元件來增強金鑰**。  當數值為 0 時，表示在沒有 VOID 的情況下進行加密。  **VOID 數字隻影響變體選擇**，不會改變防護等級。"
+            "value" : "**VOID 會在衍生金鑰之前向密碼中混入一個附加值**。  值 0 表示加密時不使用 VOID。  **解密需要相同的編號**，但它不是祕密，也不能取代強密碼。"
           }
         }
       }
@@ -17942,289 +17942,289 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "سري"
+            "value" : "رقم"
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gizli"
+            "value" : "Nömrə"
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сакрэт"
+            "value" : "Нумар"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "গোপন"
+            "value" : "নম্বর"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Secret"
+            "value" : "Número"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tajné"
+            "value" : "Číslo"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hemmelighed"
+            "value" : "Nummer"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geheimnis"
+            "value" : "Nummer"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Μυστικό"
+            "value" : "Αριθμός"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Secret"
+            "value" : "Number"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Secreto"
+            "value" : "Número"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مخفی"
+            "value" : "شماره"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salaisuus"
+            "value" : "Numero"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Secret"
+            "value" : "Numéro"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "סודי"
+            "value" : "מספר"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "गुप्त"
+            "value" : "नंबर"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tajna"
+            "value" : "Broj"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Titok"
+            "value" : "Szám"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Գաղտնի"
+            "value" : "Համար"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rahasia"
+            "value" : "Nomor"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Leyndarmál"
+            "value" : "Númer"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Segreto"
+            "value" : "Numero"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "秘密"
+            "value" : "番号"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "საიდუმლო"
+            "value" : "ნომერი"
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Құпия"
+            "value" : "Нөмір"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "비밀"
+            "value" : "번호"
           }
         },
         "ky" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сыр"
+            "value" : "Номер"
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нууц"
+            "value" : "Дугаар"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rahsia"
+            "value" : "Nombor"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hemmelig"
+            "value" : "Nummer"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geheim"
+            "value" : "Nummer"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sekret"
+            "value" : "Numer"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Segredo"
+            "value" : "Número"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Secret"
+            "value" : "Număr"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Секрет"
+            "value" : "Номер"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tajomstvo"
+            "value" : "Číslo"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hemlighet"
+            "value" : "Nummer"
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siri"
+            "value" : "Nambari"
           }
         },
         "tg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сир"
+            "value" : "Рақам"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ความลับ"
+            "value" : "หมายเลข"
           }
         },
         "tk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gizlin"
+            "value" : "Belgi"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gizli"
+            "value" : "Numara"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Секрет"
+            "value" : "Номер"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خفیہ"
+            "value" : "نمبر"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sir"
+            "value" : "Raqam"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bí mật"
+            "value" : "Số"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "密钥"
+            "value" : "编号"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "金鑰"
+            "value" : "編號"
           }
         }
       }

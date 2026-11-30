@@ -46,6 +46,7 @@
 		1F6C56C32E97F1700060015F /* EmojiMood.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6C56C22E97F1700060015F /* EmojiMood.swift */; };
 		1F6C56C52E9814590060015F /* CryptographyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6C56C42E9814590060015F /* CryptographyViewModel.swift */; };
 		1F6C56C72E98828A0060015F /* EmojiCodecManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6C56C62E98828A0060015F /* EmojiCodecManager.swift */; };
+		1F6EBB2130BE226A00395160 /* AppVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6EBB2030BE226A00395160 /* AppVersion.swift */; };
 		1F6F65F32E92C08C0095E89E /* TabBarState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6F65F22E92C08C0095E89E /* TabBarState.swift */; };
 		1F6F65F52E92C1970095E89E /* CustomTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6F65F42E92C1970095E89E /* CustomTabBar.swift */; };
 		1F6F65FA2E943EF30095E89E /* CustomTabImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6F65F92E943EF30095E89E /* CustomTabImageView.swift */; };
@@ -112,7 +113,6 @@
 		1F9AEB1F2F9018EB00A10AEB /* QRCodeCustomizationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9AEB1A2F9018EB00A10AEB /* QRCodeCustomizationViewModel.swift */; };
 		1F9AEB202F9018EB00A10AEB /* QRCodeCustomizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9AEB192F9018EB00A10AEB /* QRCodeCustomizationView.swift */; };
 		1F9AEB222F9018EB00A10AEB /* QRCodeGeneratorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9AEB1C2F9018EB00A10AEB /* QRCodeGeneratorView.swift */; };
-		1FA0160E2F8719990069A6F9 /* AppVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA0160D2F8719990069A6F9 /* AppVersion.swift */; };
 		1FA0160F2F871A680069A6F9 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1FFBB0BD2EB5094A0072600C /* StoreKit.framework */; };
 		1FA016192F87EBC50069A6F9 /* QRCodeStatic in Frameworks */ = {isa = PBXBuildFile; productRef = 1FA016182F87EBC50069A6F9 /* QRCodeStatic */; };
 		1FA1B0022EF7A00100C0FFEE /* CustomCapsulePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FA1B0012EF7A00100C0FFEE /* CustomCapsulePicker.swift */; };
@@ -183,6 +183,7 @@
 		1F6C56C22E97F1700060015F /* EmojiMood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiMood.swift; sourceTree = "<group>"; };
 		1F6C56C42E9814590060015F /* CryptographyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptographyViewModel.swift; sourceTree = "<group>"; };
 		1F6C56C62E98828A0060015F /* EmojiCodecManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiCodecManager.swift; sourceTree = "<group>"; };
+		1F6EBB2030BE226A00395160 /* AppVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersion.swift; sourceTree = "<group>"; };
 		1F6F65F22E92C08C0095E89E /* TabBarState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarState.swift; sourceTree = "<group>"; };
 		1F6F65F42E92C1970095E89E /* CustomTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabBar.swift; sourceTree = "<group>"; };
 		1F6F65F92E943EF30095E89E /* CustomTabImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabImageView.swift; sourceTree = "<group>"; };
@@ -216,7 +217,7 @@
 		1F8DDBB22E366E11005734CD /* AES256EncryptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AES256EncryptionView.swift; sourceTree = "<group>"; };
 		1F8DDBB62E366E11005734CD /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		1F8DDBB72E366E11005734CD /* VOIDApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VOIDApp.swift; sourceTree = "<group>"; };
-		1F8DDBBC2E366E11005734CD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = ../../../Void/Void/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		1F8DDBBC2E366E11005734CD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		1F8DDBE52E36785E005734CD /* Color + Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color + Ext.swift"; sourceTree = "<group>"; };
 		1F8DDBE62E36785E005734CD /* Image + Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Image + Ext.swift"; sourceTree = "<group>"; };
 		1F8DDBEE2E3678C0005734CD /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -248,7 +249,6 @@
 		1F9AEB1A2F9018EB00A10AEB /* QRCodeCustomizationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeCustomizationViewModel.swift; sourceTree = "<group>"; };
 		1F9AEB1C2F9018EB00A10AEB /* QRCodeGeneratorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeGeneratorView.swift; sourceTree = "<group>"; };
 		1F9AEB1D2F9018EB00A10AEB /* QRCodeGeneratorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRCodeGeneratorViewModel.swift; sourceTree = "<group>"; };
-		1FA0160D2F8719990069A6F9 /* AppVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersion.swift; sourceTree = "<group>"; };
 		1FA1B0012EF7A00100C0FFEE /* CustomCapsulePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCapsulePicker.swift; sourceTree = "<group>"; };
 		1FA26BEC2E90A1F6002BD74C /* VoidNumbersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoidNumbersView.swift; sourceTree = "<group>"; };
 		1FA2FBEA2E58BB510072905D /* PepperService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PepperService.swift; sourceTree = "<group>"; };
@@ -556,7 +556,7 @@
 			children = (
 				1F8DDBB72E366E11005734CD /* VOIDApp.swift */,
 				1F8DDBB62E366E11005734CD /* HomeView.swift */,
-				1FA0160D2F8719990069A6F9 /* AppVersion.swift */,
+				1F6EBB2030BE226A00395160 /* AppVersion.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -866,7 +866,6 @@
 				1F8265F82FAD417700F1EE9E /* ShareItem.swift in Sources */,
 				1F8DDBC12E366E11005734CD /* AES256EncryptionView.swift in Sources */,
 				1F64ADDF2E75835500DB44CE /* View + Ext.swift in Sources */,
-				1FA0160E2F8719990069A6F9 /* AppVersion.swift in Sources */,
 				1F9544B52EC3B0C200F0CB51 /* ExplosiveStarView.swift in Sources */,
 				1F5A9DD42F90238C00AF4CF7 /* QRCodeGeneratorManager.swift in Sources */,
 				1FA1B0022EF7A00100C0FFEE /* CustomCapsulePicker.swift in Sources */,
@@ -880,6 +879,7 @@
 				1F64ADDD2E7572CF00DB44CE /* NavigationLazyView.swift in Sources */,
 				1FBA13C42FB373BB002345E8 /* ScreenshotManager.swift in Sources */,
 				1F7D9EE32E63402F007B4DDD /* HapticsManager.swift in Sources */,
+				1F6EBB2130BE226A00395160 /* AppVersion.swift in Sources */,
 				1F8DDCF52E3C03D9005734CD /* AES256SettingsViewModel.swift in Sources */,
 				1F8DDCF32E3B96E3005734CD /* TimerPicker.swift in Sources */,
 				1F6C56C52E9814590060015F /* CryptographyViewModel.swift in Sources */,
@@ -1119,7 +1119,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 7;
-				DEVELOPMENT_ASSET_PATHS = "\"Void/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"VOID/Preview Content\"";
 				DEVELOPMENT_TEAM = 6DCRFKN8GP;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -1161,7 +1161,7 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 7;
-				DEVELOPMENT_ASSET_PATHS = "\"Void/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"VOID/Preview Content\"";
 				DEVELOPMENT_TEAM = 6DCRFKN8GP;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;

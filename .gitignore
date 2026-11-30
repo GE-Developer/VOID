@@ -1,51 +1,46 @@
-# Xcode
+# Finder
+.DS_Store
+
+# Xcode personal settings. The rules have no folder in front, so they work for
+# the project in iOS/ and wherever it lives.
+xcuserdata/
 *.xcuserstate
-*.xcuserdata/
 *.xcscmblueprint
-*.xcdebugger/
 *.xccheckout
-*.xcodeproj/project.xcworkspace/xcuserdata/
-*.xcodeproj/xcshareddata/WorkspaceSettings.xcsettings
-*.xcodeproj/xcshareddata/IDEWorkspaceChecks.plist
-*.xcodeproj/xcshareddata/xcschemes/
-*.xcodeproj/xcuserdata/
-*.xcscheme
-*.xcschememanagement.plist
-**/UserInterfaceState.xcuserstate
-
-# Workspace user data
-*.xcworkspace/xcuserdata/
-*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
-*.xcworkspace/IDEWorkspaceChecks.plist
-*.xcworkspace/xcshareddata/xcschemes/
-*.xcworkspace/xcdebugger/
-
-# Breakpoints and bookmarks
 Breakpoints_v2.xcbkptlist
 bookmarks.plist
 *.bookmarks.plist
 IDEFindNavigatorScopes.plist
-UserInterfaceState.xcuserstate
 
 # Build
 build/
 DerivedData/
-
-# Swift Package Manager
 .build/
 
-# CocoaPods
+# CocoaPods, Carthage, Fastlane
 Pods/
-
-# Carthage
-Carthage/Build/
-
-# Fastlane
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots
-fastlane/test_output
+**/Carthage/Build/
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
 
 # Misc
 *.swp
-*.DS_Store
+
+# Notes and secrets: only their encrypted archives go to GitHub, the readable
+# files stay on this Mac. Scripts/encryption.command locks and unlocks them.
+# Encrypt before committing: while the notes are open, the archive waits in
+# .git/locked, and a commit made then would drop it from the repository.
+Notes/*
+!Notes/Notes.enc
+Secrets/*
+!Secrets/Secrets.enc
+.env
+.env.*
+
+# Keys and certificates
+*.p8
+*.p12
+*.cer
+*.mobileprovision
